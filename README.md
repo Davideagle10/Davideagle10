@@ -4,7 +4,7 @@
 
 <br>
 
-**DevOps & Platform Engineer** at a leading Colombian financial institution — owning the infrastructure backbone of an enterprise-grade observability platform.
+**DevSecOps & Platform Engineer** at a leading Colombian financial institution — owning the infrastructure backbone of an enterprise-grade observability platform.
 
 <br>
 
