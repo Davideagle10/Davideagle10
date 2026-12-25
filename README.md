@@ -14,9 +14,9 @@
 
 - 📡 **Multi-account OTel pipeline architect** — instrumenting ECS tasks, Lambda functions, and EC2/WAS workloads across many accounts using OpenTelemetry, Alloy Collector, PrivateLink, and Kinesis Firehose. Designing tail sampling, cardinality control, and resource attribute normalization at production scale.
 
-- 🏗️ **IaC-first, GitOps-driven** — every piece of infrastructure versioned in Terraform and deployed through Azure DevOps CI/CD pipelines following GitFlow. Multi-environment replication with strict variable isolation and module versioning as standard practice.
+- 🏗️ **IaC-first, GitOps-driven** — Every piece of infrastructure versioned in Terraform and deployed through Azure DevOps CI/CD pipelines. Applying GitFlow and Trunk-Based Development professionally, choosing the branching strategy according to the delivery model and platform architecture. Multi-environment replication with strict variable isolation and module versioning as standard practice.
 
-- 🔐 **Security-aware platform engineer** — secrets management with AWS Secrets Manager + KMS + External Secrets Operator, admission control with Kyverno, multi-account isolation, and RBAC design. Cloud security is architecture, not an afterthought.
+- 🔐 **Security-aware platform engineer** — secrets management with AWS Secrets Manager + KMS + External Secrets Operator, admission control with Kyverno, multi-account isolation, and RBAC design. **Infrastructure and workload hardening**, including Golden AMIs, Kubernetes Security Contexts, Seccomp profiles, and container security practices. Expanding platform engineering capabilities through Cortex. Cloud security is architecture, not an afterthought.
 
 - 🎯 **Certifications** — AWS Solutions Architect Associate ✅ · X2 Cisco ✅ · In progress: AWS SAP, AWS Security Specialty, CKA, Terraform Associate.
 
