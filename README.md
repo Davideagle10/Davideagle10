@@ -10,7 +10,7 @@
 
 - 🏦 **Observability Infrastructure Lead** — designing and operating the full telemetry stack (EKS, Alloy, Loki, Mimir, Tempo, OTel) for one of the most demanding financial environments in the country. Successfully contributed to the **Dynatrace → Grafana Cloud** migration at scale.
 
-- ☸️ **Kubernetes Subject-Matter Expert** — the go-to engineer on the team for everything cluster-level: Istio service mesh, Kyverno admission control, Karpenter node autoscaling, KEDA, RBAC, and Helm chart engineering in production. If it runs in the cluster, it goes through me.
+- ☸️ **Kubernetes Subject-Matter Expert** — the go-to engineer on the team for everything cluster-level: Istio service mesh, Kyverno admission control, Karpenter node autoscaling, Kustomize, KEDA, RBAC, and Helm chart engineering in production. If it runs in the cluster, it goes through me.
 
 - 📡 **Multi-account OTel pipeline architect** — instrumenting ECS tasks, Lambda functions, and EC2/WAS workloads across many accounts using OpenTelemetry, Alloy Collector, PrivateLink, and Kinesis Firehose. Designing tail sampling, cardinality control, and resource attribute normalization at production scale.
 
